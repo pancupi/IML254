@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Gallery</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+.section{
+background: rgba(255,255,255,0.92);
+padding:30px;
+margin:25px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+text-align:center;
+
+
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 0.8s forwards;
+}
+
+
+.section:hover{
+transform: translateY(-2px);
+box-shadow:0 10px 30px rgba(120,120,255,0.35);
+}
+
+@keyframes fadeInUp{
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+margin-bottom: 25px;
+font-size: 22px;
+letter-spacing: 1px;
+}
+
+p{
+color:#5b5f97; margin-top: 10px;
+font-weight: 500;
+}
+
+.banner{
+width:100%;
+display:block;
+}
+
+.intro{
+text-align:center;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+
+.item {
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    border: 1px solid rgba(201, 182, 255, 0.2);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(120,120,255,0.2);
+    border-color: #c9b6ff;
+}
+
+
+.item img {
+    width: 100%;
+    height: 200px;         
+    object-fit: cover;     
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+
+.item video {
+    width: 100%;
+    height: 200px;         
+    object-fit: cover;     
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    background-color: #000; 
+}
+
+
+#music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #5b5f97, #c9b6ff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(91, 95, 151, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#music-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(201, 182, 255, 0.6);
+}
+
+#music-btn.playing {
+    background: linear-gradient(135deg, #a8d8ff, #5b5f97);
+}
+
+
+.intro .section {
+    margin: 0;
+    padding: 10px;
+    background: none;
+    box-shadow: none;
+    border: none;
+}
+
+
+@media (max-width: 600px) {
+    .row {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 15px;
+    }
+    .item img, .item video {
+        height: 150px;     }
+    #music-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+footer p {
+    color: white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+<audio id="bg-song" loop>
+    <source src="picture/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="gallery.html">Gallery</a>
+
+</div>
+
+<img src="picture/benner2.png" class="banner">
+
+<div class="section intro">
+    <div class="section">
+        <h1>Welcome To My Memories</h1>
+        <p>"Every picture tells a story that I will never forget."</p>
+    </div>
+</div>
+
+<div class="section">
+    <h1>MY MEMORIES</h1>
+    <p>A collection of my beautiful moments.</p>
+</div>
+
+<div class="section">
+
+<h2>MEMORY ROW 1</h2>
+
+<div class="row">
+
+    <div class="item">
+        <img src="picture/myself.jpeg" alt="Memory 1">
+        <p>Me dribble past 2 people</p>
+    </div>
+
+    <div class="item">
+        <video controls>
+            <source src="picture/gallery8.MP4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p>my hedgehog bite my pillow</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/hobbies13.jpeg" alt="Memory 2">
+        <p>me with my opponent</p>
+    </div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>MEMORY ROW 2</h2>
+
+<div class="row">
+
+    <div class="item">
+        <img src="picture/friends2.jpeg" alt="Memory 3">
+        <p>Me and my friends go to library</p>
+    </div>
+
+    <div class="item">
+        <video controls>
+            <source src="picture/gallery20.MP4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p>just a random funny tiktok</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/gallery6.jpeg" alt="Memory 4</p>">
+        <p> mail with his favourite anime character</p>
+    </div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>MEMORY ROW 3</h2>
+
+<div class="row">
+
+    <div class="item">
+        <img src="picture/gallery2.jpeg" alt="Memory 5">
+        <p>faizal don't want to play together:) </p>
+    </div>
+
+    <div class="item">
+        <img src="picture/gallery14.jpeg" alt="Memory 6">
+        <p>random mirror with them</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/gallery12.jpeg" alt="Memory 7">
+        <p>aura farming in the river</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/gallery13.jpeg" alt="Memory 8">
+        <p>this is luke vs darth vader btw </p>
+    </div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>MEMORY ROW 4</h2>
+
+<div class="row">
+
+    <div class="item">
+        <img src="picture/gallery15.jpeg" alt="Memory 9">
+        <p>me and irfan after win a competition in UiTM</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/friends3.jpeg" alt="Memory 10">
+        <p>me and mail just waking up</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/family9.jpeg" alt="Memory 11">
+        <p>she has a mustache, okay that's weird</p>
+    </div>
+
+    <div class="item">
+        <img src="picture/friends8.jpeg" alt="Memory 12">
+        <p>let's find assignment material and here we are in JJJ looking for anime merchandise</p>
+    </div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>My Personal Space © 2026</p>
+
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+sections.forEach(sec => observer.observe(sec));
+
+const audio = document.getElementById('bg-song');
+const musicBtn = document.getElementById('music-btn');
+
+function toggleMusic() {
+    if (audio.paused) {
+        audio.play();
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    } else {
+        audio.pause();
+        musicBtn.innerHTML = "🎵 Play Music";
+        musicBtn.classList.remove('playing');
+    }
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    audio.play().then(() => {
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    }).catch(error => {
+        console.log("Autoplay disekat. Menunggu klik pertama dari pengguna.");
+    });
+});
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>My Personal Space</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+.banner-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden; }
+
+.banner-wrapper {
+    display: flex;
+    width: 200%; 
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); 
+}
+
+.banner-wrapper img {
+    width: 50%; 
+    height: auto;
+    display: block;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.6);
+    color: #4b4b6b;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 12px 18px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.3s;
+    user-select: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.slider-btn:hover {
+    background: rgba(255, 255, 255, 0.9);
+    color: #5b5f97;
+    box-shadow: 0 6px 15px rgba(120,120,255,0.3);
+}
+
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+
+.section{
+background: rgba(255,255,255,0.92);
+text-align:center;
+padding:25px;
+margin:20px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+}
+
+.section:hover{
+transform:translateY(-3px);
+transition:0.3s;
+box-shadow:0 10px 25px rgba(120,120,255,0.35);
+}
+
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+}
+
+p{
+color:#5b5f97; }
+
+table{
+margin:auto;
+}
+
+td{
+padding:20px;
+text-align:center;
+}
+
+.card-img{
+width:200px;
+height:150px;
+object-fit:cover;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.sosmed a{
+text-decoration:none;
+color:#4b4b6b;
+margin:10px;
+font-weight:bold;
+}
+
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+#music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #5b5f97, #c9b6ff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(91, 95, 151, 0.4);
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#music-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(201, 182, 255, 0.6);
+}
+
+#music-btn.playing {
+    background: linear-gradient(135deg, #a8d8ff, #5b5f97);
+}
+
+@media (max-width: 480px) {
+    #music-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+<audio id="bg-song" loop>
+    <source src="picture/song.mp3" type="audio/mpeg">
+    <source src="song.wav" type="audio/wav">
+</audio>
+
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="gallery.html">Gallery</a>
+</div>
+
+<div class="banner-container">
+    <div class="banner-wrapper" id="banner-wrapper">
+        <img src="picture/benner.png" alt="Banner 1">
+        <img src="picture/benner3.png" alt="Banner 2">
+    </div>
+    
+    <button class="slider-btn prev-btn" id="prevBtn">&#10094;</button>
+    <button class="slider-btn next-btn" id="nextBtn">&#10095;</button>
+</div>
+
+<div class="section">
+<h1>Welcome To My Personal Space</h1>
+<p>A simple website about my life, memories and interests.</p>
+</div>
+
+<div class="section">
+<h2>My Sections</h2>
+
+<table>
+<tr>
+
+<td>
+<img class="card-img" src="picture/myself4.jpeg">
+<h3>About Me</h3>
+<p>A glimpse into my journey, personality and story.</p>
+</td>
+
+<td>
+<img class="card-img" src="picture/friends1.jpeg">
+<h3>Education</h3>
+<p>A path of learning and growth throughout my life.</p>
+</td>
+
+<td>
+<img class="card-img" src="picture/family2.jpeg">
+<h3>Family</h3>
+<p>The people who always support me in life.</p>
+</td>
+
+</tr>
+</table>
+
+</div>
+
+<div class="section">
+<h2>Follow Me</h2>
+
+<div class="sosmed">
+<a href="https://www.tiktok.com/@ipangnyuu?_r=1&_t=ZS-9737BP9eLod" target="_blank">TikTok</a>
+<a href="https://www.instagram.com/fannsufi?igsh=MXZ2MTNhbjM4ZjdwbA==" target="_blank">Instagram</a>
+<a href="https://wa.me/60184611597" target="_blank">WhatsApp</a>
+</div>
+
+</div>
+
+<footer>
+© 2026 My Personal Space | IML254 Purpose Only
+</footer>
+
+<script>
+    
+    const wrapper = document.getElementById('banner-wrapper');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    
+    let indeks = 0;
+    const jumlahGambar = 2; 
+    let pemasaAutoslide;
+
+    function kemaskiniSlider() {
+        wrapper.style.transform = `translateX(-${indeks * 50}%)`;
+    }
+
+    function slideSeterusnya() {
+        indeks = (indeks + 1) % jumlahGambar;
+        kemaskiniSlider();
+    }
+
+    function slideSebelumnya() {
+        indeks = (indeks - 1 + jumlahGambar) % jumlahGambar;
+        kemaskiniSlider();
+    }
+
+    function resetPemasa() {
+        clearInterval(pemasaAutoslide);
+        pemasaAutoslide = setInterval(slideSeterusnya, 4000); 
+    }
+
+    nextBtn.addEventListener('click', () => {
+        slideSeterusnya();
+        resetPemasa();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        slideSebelumnya();
+        resetPemasa();
+    });
+
+    resetPemasa();
+
+        const audio = document.getElementById('bg-song');
+    const musicBtn = document.getElementById('music-btn');
+
+    function toggleMusic() {
+        if (audio.paused) {
+            audio.play();
+            musicBtn.innerHTML = "⏸️ Pause Music";
+            musicBtn.classList.add('playing');
+        } else {
+            audio.pause();
+            musicBtn.innerHTML = "🎵 Play Music";
+            musicBtn.classList.remove('playing');
+        }
+    }
+
+    
+    window.addEventListener('DOMContentLoaded', () => {
+        audio.play().then(() => {
+            musicBtn.innerHTML = "⏸️ Pause Music";
+            musicBtn.classList.add('playing');
+        }).catch(error => {
+            console.log("Autoplay disekat. Menunggu klik pertama dari pengguna.");
+        });
+    });
+</script>
+
+</body>
+</html>

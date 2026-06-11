@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Gallery</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+.section{
+background: rgba(255,255,255,0.92);
+padding:25px;
+margin:20px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+text-align:center; 
+
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 0.8s forwards;
+}
+
+
+.section:hover{
+transform: translateY(-5px) scale(1.01);
+box-shadow:0 10px 30px rgba(120,120,255,0.35);
+}
+
+
+@keyframes fadeInUp{
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.left{
+text-align:left;
+}
+
+.right{
+text-align:right;
+}
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+margin-bottom: 20px;
+}
+
+p{
+color:#5b5f97; 
+text-align:center;
+line-height: 1.6;
+margin-top: 15px;
+}
+
+
+.fam-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover; 
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.banner{
+width:100%;
+display:block;
+}
+
+.intro{
+text-align:center;
+}
+
+
+@media (max-width: 768px) {
+    .fam-img {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+footer p {
+    color: white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="Hobbies.html">hobbies</a>
+<a href="gallery.html">Gallery</a>
+
+</div>
+
+<img src="picture/benner2.png" class="banner">
+
+<!-- SPECIAL PERSON SECTION (ISI UTAMA BARU) -->
+<div id="special" class="section">
+
+<h2>TO SOMEONE SPECIAL</h2>
+
+<img class="fam-img" src="picture/family8.jpeg" alt="Someone Special">
+
+<p>In a world full of noise, you became my quiet comfort.
+
+You were never just part of my story, you became a feeling I never want to lose.
+
+If someday distance separates us, I hope memories will still keep you close to my heart.
+
+Thank you for being my “special chapter” in this life.
+
+You were the one who stayed when things were difficult. You were always there beside me during my hardest moments, and even when I was involved in an accident, you were willing to travel from far away just to make sure I was okay. That is something I will never forget.
+
+To be honest, I was never the type of person who was interested in getting to know someone romantically. But you were different. I don't know how to explain it, but from the very first time we met, something in my life started to change. Being with you felt natural, comfortable, and meaningful in a way I had never experienced before.
+
+<br><br> Even though you are not my family yet, I hope one day you will be. I want to see you smile and laugh for the rest of our lives. I want to be there for you through every joy and every challenge. And just as I have always tried to protect my mother after the passing of my late father, I want to protect you, care for you, and make sure you never have to face life's battles alone.
+
+You are not only someone I love, you are someone I want to build a future with, grow old with, and cherish for the rest of my life.</p>
+
+</div>
+
+<footer>
+
+<p>My Personal Space © 2026</p>
+
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+sections.forEach(sec => observer.observe(sec));
+</script>
+
+</body>
+
+</html>

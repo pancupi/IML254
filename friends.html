@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Friends</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+
+.section{
+background: rgba(255,255,255,0.92);
+padding:25px;
+margin:20px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 0.8s forwards;
+}
+
+.section:hover{
+transform: translateY(-5px) scale(1.01);
+box-shadow:0 10px 30px rgba(120,120,255,0.35);
+}
+
+@keyframes fadeInUp{
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+margin-top: 0;
+margin-bottom: 15px;
+}
+
+p{
+color:#5b5f97; 
+line-height: 1.6;
+}
+
+.banner{
+width:100%;
+display:block;
+}
+
+.intro{
+text-align:center;
+}
+
+
+
+
+.friends-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;     
+    justify-content: center;  
+    gap: 40px;                
+    max-width: 1000px;
+    margin: 15px auto 0 auto;
+    text-align: left;         
+}
+
+
+.friends-container.reverse {
+    flex-direction: row-reverse;
+}
+
+.friends-media {
+    flex: 0 0 auto; }
+
+
+.friends-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    display: block;
+}
+
+.friends-text {
+    flex: 1; }
+
+
+#music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #5b5f97, #c9b6ff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(91, 95, 151, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#music-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(201, 182, 255, 0.6);
+}
+
+#music-btn.playing {
+    background: linear-gradient(135deg, #a8d8ff, #5b5f97);
+}
+
+
+@media (max-width: 768px) {
+    .friends-container, .friends-container.reverse {
+        flex-direction: column; 
+        gap: 20px;
+        text-align: center;      
+    }
+    .friends-img {
+        width: 250px;
+        height: 250px;          
+    }
+    #music-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+margin-top: 30px;
+}
+
+footer p {
+    color: white;
+    margin: 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+
+<audio id="bg-song" loop>
+    <source src="picture/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="gallery.html">Gallery</a>
+
+</div>
+
+<img src="picture/benner2.png" class="banner">
+
+<div class="section intro">
+
+<h1>Welcome To My Circle</h1>
+
+<p>
+"Some friends become a part of our story forever."
+</p>
+
+</div>
+
+<div class="section intro">
+
+<h1>MY PEOPLE</h1>
+
+<p>Friends are memories I will never forget.</p>
+
+</div>
+
+<!-- UITM FRIENDS (Gambar Kiri, Teks Kanan) -->
+<div class="section">
+
+    <div class="friends-container">
+        <div class="friends-media">
+            <img class="friends-img" src="picture/hobbies8.jpeg" alt="UiTM Friends">
+        </div>
+        <div class="friends-text">
+            <h2>UITM FRIENDS</h2>
+            <p>
+            My journey at UiTM became more meaningful because of the friends I met along the way. We started as strangers in lecture halls, but slowly became close friends through classes, group assignments, and daily campus life. From the beginning, we shared notes, helped each other understand difficult topics, and slowly built a bond that made every lecture feel less stressful and more enjoyable.
+
+<br><br>Some of my best memories are the late-night study sessions that often turned into laughter instead of silence. What was supposed to be serious revision time would somehow become moments full of jokes, random conversations, and encouragement when we felt tired. Through all the deadlines, exams, and pressure, we always stood by each other, and that is what made our friendship at UiTM truly special and unforgettable.
+
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- SECONDARY SCHOOL FRIENDS GROUP 2 (Gambar Kanan, Teks Kiri) -->
+<div class="section">
+
+    <div class="friends-container reverse">
+        <div class="friends-media">
+            <img class="friends-img" src="picture/friends9.jpeg" alt="Secondary School Friends Group 2">
+        </div>
+        <div class="friends-text">
+            <h2>SECONDARY SCHOOL FRIENDS (GROUP 2)</h2>
+            <p>
+            My Group 2 friends are some of the most unforgettable people in my life. We became close during our school years, and from there, everything just naturally grew into a strong friendship. We shared countless inside jokes, silly school pranks, and random moments that made our school days feel lighter and more enjoyable. Every laugh and every memory we created together still feels fresh whenever I think about it.
+
+<br><br>Even though everyone is now busy with their own lives, studies, and responsibilities, we still find ways to keep in touch. Sometimes it’s just a short message, sometimes a late-night conversation, and sometimes rare meet-ups that bring back all those old memories. No matter how much time passes, the bond we built in Group 2 remains strong, and it will always be a part of my life that I truly cherish.
+
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- SECONDARY SCHOOL FRIENDS GROUP 1 (Gambar Kiri, Teks Kanan) -->
+<div class="section">
+
+    <div class="friends-container">
+        <div class="friends-media">
+            <img class="friends-img" src="picture/friends6.jpeg" alt="Secondary School Friends Group 1">
+        </div>
+        <div class="friends-text">
+            <h2>SECONDARY SCHOOL FRIENDS (GROUP 1)</h2>
+            <p>
+            My Group 1 friends are my oldest and most meaningful friendships, the kind that have stayed with me since the early school days. We grew up together, sharing simple moments that slowly turned into lifelong memories. From classroom laughter to school events, and even the quiet moments in between, they have always been there through every phase of my life.
+
+<br><br>What makes this friendship so special is how we have stayed connected through thick and thin, no matter how much life has changed. Even when everyone became busy with their own paths, we still find ways to check on each other, laugh about old memories, and support one another when needed. To me, Group 1 is not just a group of friends, but a part of my life story that I will always value deeply.
+
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+
+<p>My Personal Space © 2026</p>
+
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+sections.forEach(sec => observer.observe(sec));
+
+
+const audio = document.getElementById('bg-song');
+const musicBtn = document.getElementById('music-btn');
+
+function toggleMusic() {
+    if (audio.paused) {
+        audio.play();
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    } else {
+        audio.pause();
+        musicBtn.innerHTML = "🎵 Play Music";
+        musicBtn.classList.remove('playing');
+    }
+}
+
+
+window.addEventListener('DOMContentLoaded', () => {
+    audio.play().then(() => {
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    }).catch(error => {
+        console.log("Autoplay disekat. Menunggu klik pertama dari pengguna.");
+    });
+});
+</script>
+
+</body>
+
+</html>

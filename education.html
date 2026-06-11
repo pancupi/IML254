@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Education</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+.section{
+background: rgba(255,255,255,0.92);
+padding:25px;
+margin:20px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+text-align:center; 
+
+
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 0.8s forwards;
+}
+
+
+.section:hover{
+transform: translateY(-5px) scale(1.01);
+box-shadow:0 10px 30px rgba(120,120,255,0.35);
+}
+
+
+@keyframes fadeInUp{
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+}
+
+p{
+color:#5b5f97;
+}
+
+img{
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+display: inline-block;
+margin: 5px;
+}
+
+.banner{
+width:100%;
+display:block;
+}
+
+.intro{
+text-align:center;
+}
+
+
+.edu-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 950px;
+    margin: 20px auto 0 auto;
+}
+
+
+.edu-container.reverse {
+    flex-direction: row-reverse;
+}
+
+.edu-media {
+    flex: 1;
+    max-width: 300px; }
+
+.edu-media img {
+    width: 100%;
+    height: 200px;    
+    object-fit: cover; }
+
+.edu-text {
+    flex: 1;
+    text-align: center; 
+}
+
+
+.achieve-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.achieve-box {
+    flex: 1;
+    text-align: center;
+}
+
+.achieve-box img {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+#music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #5b5f97, #c9b6ff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(91, 95, 151, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#music-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(201, 182, 255, 0.6);
+}
+
+#music-btn.playing {
+    background: linear-gradient(135deg, #a8d8ff, #5b5f97);
+}
+
+
+@media (max-width: 768px) {
+    .edu-container, .edu-container.reverse, .achieve-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .edu-media {
+        max-width: 250px;
+        margin: 0 auto;
+    }
+    #music-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+}
+
+footer p {
+    color: white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+
+<audio id="bg-song" loop>
+    <source src="picture/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="gallery.html">Gallery</a>
+
+</div>
+
+<img src="picture/benner2.png" class="banner">
+
+<div class="section intro">
+<h1>Welcome To My Journey</h1>
+
+<p>
+"Every step of education shaped who I am today."
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>KINDERGARTEN</h2>
+
+<div class="edu-container">
+    <div class="edu-media">
+        <img src="picture/education.png" alt="Kindergarten">
+    </div>
+    <div class="edu-text">
+        <p><b>Tadika Intelek Kualiti Bestari</b></p>
+        <p>Write your kindergarten memories here.One of my sweetest memories from kindergarten was spending time with my friends while learning new things together. I learned how to spell simple words, draw colorful pictures, and play fun games with my classmates. Every day was full of laughter, excitement, and new experiences. Those moments made my kindergarten years unforgettable and very special to me.</p>
+    </div>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>PRIMARY SCHOOL</h2>
+
+<div class="edu-container reverse">
+    <div class="edu-media">
+        <img src="picture/education2.jfif" alt="Primary School">
+    </div>
+    <div class="edu-text">
+        <p><b>Sekolah Rendah Sungai Puyu</b></p>
+        <p>My primary school years were filled with many memorable experiences. I spent six years learning new subjects, making friends, and participating in various school activities. One of the most memorable moments was preparing for the UPSR examination. Although it was a stressful period, it taught me the importance of discipline, hard work, and time management.
+
+Besides academics, I also enjoyed taking part in co-curricular activities such as sports, clubs, and school events. These activities helped me develop teamwork, confidence, and leadership skills. Looking back, my primary school years were an important chapter of my life that gave me valuable lessons and wonderful memories.
+</p>
+    </div>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>SECONDARY SCHOOL</h2>
+
+<div class="edu-container">
+    <div class="edu-media">
+        <img src="picture/education3.jfif" alt="Secondary School">
+    </div>
+    <div class="edu-text">
+        <p><b>Sekolah Menengah Islam Al-Masriyah</b></p>
+        <p>My secondary school years were some of the most memorable moments of my life. As a teenager, I experienced many challenges, learned valuable lessons, and built strong friendships. One of the most important phases was preparing for the SPM examination. It required a lot of effort, dedication, and late-night studying, but it also taught me perseverance and responsibility.
+
+Apart from academics, I enjoyed spending time with my close friends. We studied together, participated in school activities, and shared many happy moments. The laughter, support, and memories we created made my secondary school life special and unforgettable. Looking back, those years helped shape who I am today.
+.</p>
+    </div>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>UNIVERSITI TEKNOLOGI MARA</h2>
+
+<div class="edu-container reverse">
+    <div class="edu-media">
+        <img src="picture/education4.gif" alt="UiTM">
+    </div>
+    <div class="edu-text">
+        <p><b>CDIM144</b></p>
+        <p>My journey at UiTM has been a valuable and meaningful experience. As a university student, I have learned to become more independent, responsible, and disciplined in managing my studies and daily life. University life is very different from school because it requires greater commitment and self-motivation.
+
+One of the biggest challenges I face is handling lectures, assignments, and group projects within limited deadlines. Although it can be stressful at times, these experiences have helped me improve my time management, communication, and problem-solving skills. Working with classmates on assignments has also taught me the importance of teamwork and cooperation.
+
+Looking ahead, my goal is to successfully complete my studies with excellent results and build a successful career in the future. I hope to continue developing my knowledge and skills so that I can contribute positively to society and achieve my personal and professional ambitions.</p>
+    </div>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>MY ACHIEVEMENTS</h2>
+
+<div class="achieve-container">
+    <div class="achieve-box">
+        <img src="picture/education5.jpg" alt="Achievement 1">
+        <p><b>Achievement 1</b></p>
+        <p>One of my proudest achievements during secondary school was representing my school in athletics competitions. I won a gold medal in the 100-meter sprint, showing the results of my hard work and dedication in training. I also participated in the 4x100-meter relay and won a bronze medal, as well as the 4x400-meter relay where my team earned another bronze medal. These achievements taught me the importance of discipline, determination, and teamwork. Winning medals for my school was an unforgettable experience that boosted my confidence and remains one of my favorite memories from my school years.</p>
+    </div>
+
+    <div class="achieve-box">
+        <img src="picture/hobbies12.jpeg" alt="Achievement 2">
+        <p><b>Achievement 2</b></p>
+        <p>Another memorable achievement during my secondary school years was winning the district-level football tournament with my teammates. Throughout my upper form years, I actively participated in the school football team and worked hard alongside my friends during training sessions and competitions. Winning the tournament was a proud moment for all of us because it reflected our teamwork, determination, and dedication. The experience not only strengthened our friendship but also taught me valuable lessons about leadership, discipline, and cooperation. It remains one of the most unforgettable memories of my secondary school life.</p>
+    </div>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>A MESSAGE TO MY FUTURE SELF</h2>
+
+<p>
+Keep learning,<br>
+keep growing,<br>
+and never stop believing in yourself.
+</p>
+
+</div>
+
+<footer>
+
+<p>
+My Personal Space © 2026
+</p>
+
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.15 });
+
+sections.forEach(sec => observer.observe(sec));
+
+
+const audio = document.getElementById('bg-song');
+const musicBtn = document.getElementById('music-btn');
+
+function toggleMusic() {
+    if (audio.paused) {
+        audio.play();
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    } else {
+        audio.pause();
+        musicBtn.innerHTML = "🎵 Play Music";
+        musicBtn.classList.remove('playing');
+    }
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    audio.play().then(() => {
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    }).catch(error => {
+        console.log("Autoplay disekat. Menunggu klik pertama dari pengguna.");
+    });
+});
+</script>
+
+</body>
+
+</html>

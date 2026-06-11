@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>About Me</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+.section{
+background: rgba(255,255,255,0.92);
+padding:25px;
+margin:20px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+text-align:center; 
+
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 0.8s forwards;
+}
+
+.section:hover{
+transform: translateY(-5px) scale(1.01);
+box-shadow:0 10px 30px rgba(120,120,255,0.35);
+}
+
+
+@keyframes fadeInUp{
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.left{
+text-align:left;
+}
+
+.right{
+text-align:right;
+}
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+}
+
+p{
+color:#5b5f97;
+}
+
+img{
+width:250px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+display: inline-block; 
+margin: 5px;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: inline-block;
+    margin: 8px;
+}
+
+.banner{
+width:100%;
+display:block;
+}
+
+.intro{
+text-align:center;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    justify-content: center;
+    gap: 30px; 
+    max-width: 950px;
+    margin: 20px auto 0 auto;
+}
+
+.about-video {
+    flex: 1;
+    max-width: 400px; 
+}
+
+.about-video video {
+    width: 100%;
+    height: auto;
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: block;
+}
+
+.about-text {
+    flex: 1;
+    text-align: center; }
+
+#music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #5b5f97, #c9b6ff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(91, 95, 151, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#music-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(201, 182, 255, 0.6);
+}
+
+#music-btn.playing {
+    background: linear-gradient(135deg, #a8d8ff, #5b5f97);
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column; 
+        text-align: center;
+    }
+    #music-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+}
+
+footer p {
+    color: white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+
+<audio id="bg-song" loop>
+    <source src="picture/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="gallery.html">Gallery</a>
+
+</div>
+
+<img src="picture/benner2.png" class="banner">
+
+<div class="section intro">
+<h1>Welcome To My Story</h1>
+
+<p>Finding peace in the little things.</p>
+
+</div>
+
+<div class="section">
+
+<h2>ABOUT ME</h2>
+
+<div class="about-container">
+    
+    <div class="about-video">
+        <video controls>
+            <source src="picture/videoabout.MP4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    
+    <div class="about-text">
+        <p>Hi, my name is Muhammad Irfan Sufian bin Muhammad Sofy Sotify.</p>
+        <p>I am 20 years old and I live in Penang. I come from a big family of seven siblings. In my free time, I love playing football and going for motorcycle rides. I would describe myself as a quiet and shy person, but I enjoy the things I do.</p>
+    </div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>PERSONAL INFORMATION</h2>
+
+<img class="profile-img" src="picture/myself7.jpeg">
+<img class="profile-img" src="picture/myself9.jpeg">
+<img class="profile-img" src="picture/myself5.jpeg">
+
+<br><br>
+
+<p>Name : Muhammad Irfan Sufian bin Muhammad Sofy Sotify</p>
+<p>Age : 20 years old</p>
+<p>Date of Birth : 19/5/2006</p>
+<p>Hometown : Ampang Jajar, BUTTERWORTH, PULAU PINANG </p>
+
+</div>
+
+<div class="section">
+
+<h2>THINGS I LOVE</h2>
+
+<table align="center">
+
+<tr>
+<td>
+<img src="picture/myself6.jpeg" width="180">
+<p>♡ Riding Motorcycle</p>
+</td>
+
+<td>
+<img src="picture/gallery14.jpeg" width="180">
+<p>♡ Spending Time With Friends</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="picture/about2.webp" width="180">
+<p>♡ Watching Movies</p>
+</td>
+
+<td>
+<img src="picture/about.jfif" width="180">
+<p>♡ Listening To Music</p>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="section">
+
+<h2>FAVOURITE QUOTE</h2>
+
+<img src="picture/about3.avif" width="250">
+
+
+</div>
+
+<div class="section">
+
+<h2>A LITTLE MESSAGE</h2>
+
+<p>Thank you for visiting my personal space, I really appreciate it.</p>
+
+</div>
+
+<footer>
+
+<p>My Personal Space © 2026</p>
+
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+window.addEventListener('load', () => {
+    sections.forEach(sec => observer.observe(sec));
+});
+
+const audio = document.getElementById('bg-song');
+const musicBtn = document.getElementById('music-btn');
+
+function toggleMusic() {
+    if (audio.paused) {
+        audio.play();
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    } else {
+        audio.pause();
+        musicBtn.innerHTML = "🎵 Play Music";
+        musicBtn.classList.remove('playing');
+    }
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    audio.play().then(() => {
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    }).catch(error => {
+        console.log("Autoplay disekat. Menunggu klik pertama dari pengguna.");
+    });
+});
+</script>
+
+</body>
+</html>

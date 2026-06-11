@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Family</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg, #dbe7ff, #c9b6ff, #f5f1eb);
+font-family:Arial;
+margin:0;
+}
+
+.navbar{
+background: linear-gradient(90deg, #ffffff, #eef2ff);
+text-align:center;
+padding:20px;
+border-bottom:2px solid #c9b6ff;
+}
+
+.navbar a{
+text-decoration:none;
+color:#4b4b6b;
+margin:15px;
+font-weight:bold;
+}
+
+.section{
+background: rgba(255,255,255,0.92);
+padding:25px;
+margin:20px; 
+border-radius:15px;
+box-shadow:0 6px 20px rgba(120,120,255,0.25);
+border:1px solid rgba(180,160,255,0.3);
+text-align:center; 
+
+
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeInUp 0.8s forwards;
+}
+
+.section:hover{
+transform: translateY(-5px) scale(1.01);
+box-shadow:0 10px 30px rgba(120,120,255,0.35);
+}
+
+@keyframes fadeInUp{
+to{
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+h1{
+color:#5b5f97;
+}
+
+h2{
+color:#5b5f97;
+margin-bottom: 20px;
+}
+
+p{
+color:#5b5f97;
+text-align:center;
+line-height: 1.6;
+margin-top: 15px;
+}
+
+
+.fam-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover; 
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: inline-block; 
+    margin-bottom: 10px;
+}
+
+.banner{
+width:100%;
+display:block;
+}
+
+.intro{
+text-align:center;
+}
+
+
+.letter {
+    background: linear-gradient(135deg, #ffffff, #fef8f5);
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(200, 160, 255, 0.2);
+    border: 2px dashed #c9b6ff;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.letter:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(200, 160, 255, 0.35);
+}
+
+.letter a {
+    display: inline-block;
+    background: #5b5f97;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(91, 95, 151, 0.3);
+}
+
+.letter a:hover {
+    background: #c9b6ff;
+    color: #4b4b6b;
+    box-shadow: 0 6px 15px rgba(201, 182, 255, 0.5);
+}
+
+#music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #5b5f97, #c9b6ff);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(91, 95, 151, 0.4);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#music-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 22px rgba(201, 182, 255, 0.6);
+}
+
+#music-btn.playing {
+    background: linear-gradient(135deg, #a8d8ff, #5b5f97);
+}
+
+@media (max-width: 768px) {
+    .fam-img {
+        width: 250px;
+        height: 250px; 
+    }
+    #music-btn {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+footer{
+background: linear-gradient(90deg, #c9b6ff, #a8d8ff);
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+footer p {
+    color: white;
+    text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button id="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+<audio id="bg-song" loop>
+    <source src="picture/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="friends.html">Friends</a>
+<a href="hobbies.html">hobbies</a>
+<a href="gallery.html">Gallery</a>
+
+</div>
+
+<img src="picture/benner2.png" class="banner">
+
+<div class="section intro">
+
+<h1>Welcome To My Home</h1>
+
+<p>
+"A family is not always about blood.<br>
+It is about the people who stay by your side."
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>THE HEART OF MY HOME</h2>
+
+<img class="fam-img" src="picture/family4.jpeg" alt="Mother">
+
+<p>
+My mother is one of the most important people in my life. She has always been my greatest source of strength, especially during times when I feel tired, stressed, or unsure about myself. No matter how difficult life becomes, she is always there to support me and remind me not to give up.
+
+She is the kind of person who puts others before herself. Even when she is exhausted, she still makes sure I am okay, that I have what I need, and that I am on the right path in life. Her sacrifices and unconditional love are things I can never fully repay.
+
+Whenever I face challenges, she is the first person I turn to. Just hearing her voice or seeing her smile is enough to calm me down and give me courage again. She always believes in me, even when I doubt myself.
+
+To me, she is not just my mother, but also my role model, my protector, and my biggest supporter in life. I hope one day I can become someone who makes her proud and give back even a small part of what she has given me.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>THE STRENGTH OF MY HOME</h2>
+
+<img class="fam-img" src="picture/family6.jpeg" alt="Father">
+
+<p>
+My father is a hardworking person who inspires me to keep moving forward.
+His advice and guidance mean a lot to me. But unfortunately he died when i was young and i never get a chance to show him each one of my achievement.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>THE JOY OF MY HOME</h2>
+
+<img class="fam-img" src="picture/family12.jpeg" alt="Siblings">
+
+<p>
+My siblings bring happiness and wonderful memories into my life. They are not just my family, but also my closest companions as I grow up. We share many moments together that I will always cherish, from simple daily conversations to laughter during our free time at home.
+
+Even when we argue or disagree, it never lasts long because at the end of the day, we always come back to support each other. Growing up with them has taught me the meaning of patience, understanding, and unconditional love.
+
+They have been with me through different phases of my life, and each memory we created together feels special in its own way. No matter where life takes us in the future, I believe the bond we share will always remain strong and meaningful to me.
+
+</p>
+
+</div>
+
+<div class="letter" style="border: none; background: none; box-shadow: none; padding: 0;">
+
+<p style="font-size: 20px; font-weight: bold; margin: 0 0 15px 0;">💌 A Hidden Letter</p>
+<p style="margin: 0 0 20px 0;">Some stories are too special to be placed with the others. <br> PRESS HERE👇👇👇</p>
+
+
+<a href="letter.html" style="background: none; padding: 0; box-shadow: none; display: inline-block;">
+    <img src="picture/letter.jfif" alt="Open Letter" style="width: 250px; height: 180px; object-fit: cover; border-radius: 15px; box-shadow: 0 6px 20px rgba(120,120,255,0.3); transition: transform 0.3s ease;">
+</a>
+
+</div>
+
+<div class="section">
+
+<h2>A MESSAGE TO MY FAMILY</h2>
+
+<p>
+Thank you for being my source of happiness,<br>
+strength and support.
+</p>
+
+</div>
+
+<footer>
+
+<p>
+My Personal Space © 2026
+</p>
+
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.section, .letter');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.15 });
+
+elements.forEach(el => observer.observe(el));
+
+const audio = document.getElementById('bg-song');
+const musicBtn = document.getElementById('music-btn');
+
+function toggleMusic() {
+    if (audio.paused) {
+        audio.play();
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    } else {
+        audio.pause();
+        musicBtn.innerHTML = "🎵 Play Music";
+        musicBtn.classList.remove('playing');
+    }
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    audio.play().then(() => {
+        musicBtn.innerHTML = "⏸️ Pause Music";
+        musicBtn.classList.add('playing');
+    }).catch(error => {
+        console.log("Autoplay disekat. Menunggu klik pertama dari pengguna.");
+    });
+});
+</script>
+
+</body>
+
+</html>
